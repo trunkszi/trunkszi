@@ -101,7 +101,7 @@ const NATHAN: QuantDev = QuantDev {
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/trunkszi/uarch/pull/2) in [trunkszi/uarch](https://github.com/trunkszi/uarch)
+1. 🎉 Merged PR [#1](https://github.com/trunkszi/grpcxx/pull/1) in [trunkszi/grpcxx](https://github.com/trunkszi/grpcxx)
 <!--END_SECTION:activity-->
 
 <div align="center">
