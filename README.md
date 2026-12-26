@@ -101,7 +101,7 @@ const NATHAN: QuantDev = QuantDev {
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v2.2.0-cp315t (Python 3.15t free-threaded Linux x86_64)](https://github.com/trunkszi/polars-runtime-32-ft/releases/tag/v2.2.0-cp315t) in [trunkszi/polars-runtime-32-ft](https://github.com/trunkszi/polars-runtime-32-ft)
+1. 🎉 Merged PR [#2](https://github.com/trunkszi/hyperswitch/pull/2) in [trunkszi/hyperswitch](https://github.com/trunkszi/hyperswitch)
 <!--END_SECTION:activity-->
 
 <div align="center">
