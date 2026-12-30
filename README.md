@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:CE422B,100:0D1117&height=220&section=header&text=Nathan%20Shea&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=Quant%20Developer%20%7C%20Low%20Latency%20%7C%20ML%20%7C%20Trading%20Systems&descSize=16&descColor=DEA584&descAlignY=52" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:CE422B,100:0D1117&height=220&section=header&text=Rory%20Shea&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=Quant%20Developer%20%7C%20Low%20Latency%20%7C%20ML%20%7C%20Trading%20Systems&descSize=16&descColor=DEA584&descAlignY=52" alt="header" />
 
 <div align="center">
 
@@ -22,8 +22,8 @@ struct QuantDev {
     focus:     &'static [&'static str],
 }
 
-const NATHAN: QuantDev = QuantDev {
-    name:      "Nathan Shea",
+const RORY: QuantDev = QuantDev {
+    name:      "Rory Shea",
     role:      "Senior Quant Developer",
     languages: &["Rust", "C++", "Python", "Shell", "TypeScript"],
     systems:   &["Market Data", "OMS/EMS", "Strategy Engine", "Risk Management"],
