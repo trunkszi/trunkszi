@@ -101,7 +101,7 @@ const RORY: QuantDev = QuantDev {
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#13](https://github.com/trunkszi/cares-rs/pull/13) in [trunkszi/cares-rs](https://github.com/trunkszi/cares-rs)
+1. 💪 Opened PR [#2](https://github.com/trunkszi/clapp/pull/2) in [trunkszi/clapp](https://github.com/trunkszi/clapp)
 <!--END_SECTION:activity-->
 
 <div align="center">
